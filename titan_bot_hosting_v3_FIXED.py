@@ -53,7 +53,7 @@ DB_FILE = DATA / "hosting.json"
 for directory in (DATA, PROJECTS, LOGS):
     directory.mkdir(parents=True, exist_ok=True)
 
-TOKEN = "8806896770:AAE-Eqhfj5zOniomwRZLlCYOGCaqtxti0aU"
+TOKEN = "8806896770:AAG0AVsd9uIWvq-tcp_2JSVyZVcFpWYmeKY"
 OWNER_ID = 8447733447
 
 def env_int(name, default):
